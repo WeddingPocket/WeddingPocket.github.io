@@ -6,7 +6,7 @@
 <title>화:답 - 청첩장 정리·축의금 기록 앱</title>
 <meta name="description" content="청첩장 링크 하나로 예식 정보 정리, 축의금 기록과 식장 후기까지.">
 <link rel="canonical" href="https://www.hwadap.co.kr/">
-<meta name="theme-color" content="#fffaf5">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="화:답">
 <meta property="og:title" content="화:답 - 청첩장 정리·축의금 기록 앱">
@@ -102,52 +102,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  /* ---- 토큰: 라이트(기본) ---- */
+  /* ---- 토큰 ---- */
   :root {
-    --bg: #fffaf5;
+    --bg: #ffffff;
     --surface: #ffffff;
-    --surface-2: #fdf2f4;
-    --ink: #1f1a24;
-    --ink-soft: rgba(31, 26, 36, 0.62);
-    --ink-faint: rgba(31, 26, 36, 0.4);
-    --accent: #d1546f;
-    --accent-strong: #b13c58;
-    --accent-tint: #eea0af;
-    --gold: #c99a4c;
-    --border: rgba(31, 26, 36, 0.09);
-    --border-soft: rgba(31, 26, 36, 0.06);
-  }
-  /* ---- 토큰: 시스템 다크(명시적 선택 없을 때) ---- */
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #171219;
-      --surface: rgba(255, 255, 255, 0.045);
-      --surface-2: rgba(209, 84, 111, 0.1);
-      --ink: #fffaf5;
-      --ink-soft: rgba(255, 250, 245, 0.68);
-      --ink-faint: rgba(255, 250, 245, 0.42);
-      --accent: #e2758c;
-      --accent-strong: #eea0af;
-      --accent-tint: #8f2f47;
-      --gold: #e0b872;
-      --border: rgba(255, 255, 255, 0.11);
-      --border-soft: rgba(255, 255, 255, 0.07);
-    }
-  }
-  /* ---- 토큰: 명시적 다크 선택 ---- */
-  :root[data-theme="dark"] {
-    --bg: #171219;
-    --surface: rgba(255, 255, 255, 0.045);
-    --surface-2: rgba(209, 84, 111, 0.1);
-    --ink: #fffaf5;
-    --ink-soft: rgba(255, 250, 245, 0.68);
-    --ink-faint: rgba(255, 250, 245, 0.42);
-    --accent: #e2758c;
-    --accent-strong: #eea0af;
-    --accent-tint: #8f2f47;
-    --gold: #e0b872;
-    --border: rgba(255, 255, 255, 0.11);
-    --border-soft: rgba(255, 255, 255, 0.07);
+    --surface-2: #eaf4fe;
+    --ink: #1b2233;
+    --ink-soft: rgba(27, 34, 51, 0.64);
+    --ink-faint: rgba(27, 34, 51, 0.45);
+    --accent: #1f8ef1;
+    --accent-strong: #1672c7;
+    --accent-tint: #9fd0fa;
+    --gold: #1f8ef1;
+    --border: rgba(27, 34, 51, 0.1);
+    --border-soft: rgba(27, 34, 51, 0.06);
   }
 
   * { box-sizing: border-box; }
@@ -188,7 +156,7 @@
     width: 84px;
     height: 84px;
     border-radius: 22px;
-    box-shadow: 0 12px 28px -12px rgba(177, 60, 88, 0.35);
+    box-shadow: 0 12px 28px -12px rgba(31, 142, 241, 0.3);
     display: block;
     opacity: 0;
     animation: rise-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.05s forwards;
@@ -261,7 +229,7 @@
     border: 1px solid var(--border);
     border-radius: 28px;
     background: var(--surface);
-    box-shadow: 0 24px 48px -24px rgba(177, 60, 88, 0.35);
+    box-shadow: 0 24px 48px -24px rgba(31, 142, 241, 0.3);
     overflow: hidden;
     line-height: 0;
   }
@@ -476,7 +444,7 @@
         <h2>청첩장 받으면<br>링크만 붙여넣으세요</h2>
         <p class="desc">예식 날짜, 장소, 계좌까지 알아서 정리해 드려요.</p>
       </div>
-      <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/screens/invite-detail-dark.webp"><img src="/assets/screens/invite-detail-light.webp" alt="청첩장에서 정리된 예식 일시·장소·계좌가 보이는 화:답 앱의 예식 상세 화면" width="720" height="1350" loading="lazy"></picture></div>
+      <div class="phone"><img src="/assets/screens/invite-detail-light.webp" alt="청첩장에서 정리된 예식 일시·장소·계좌가 보이는 화:답 앱의 예식 상세 화면" width="720" height="1350" loading="lazy"></div>
     </div>
   </div>
 
@@ -487,7 +455,7 @@
         <h2>누구한테 얼마 냈는지<br>이제 안 헷갈려요</h2>
         <p class="desc">낸 축의금이 한곳에 모이고, 관계별로 다른 사람들은 얼마 냈는지도 보여요.</p>
       </div>
-      <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/screens/ledger-dark.webp"><img src="/assets/screens/ledger-light.webp" alt="낸 축의금 총액과 예식별 기록이 보이는 화:답 앱 장부 화면" width="720" height="1350" loading="lazy"></picture></div>
+      <div class="phone"><img src="/assets/screens/ledger-light.webp" alt="낸 축의금 총액과 예식별 기록이 보이는 화:답 앱 장부 화면" width="720" height="1350" loading="lazy"></div>
     </div>
   </div>
 
@@ -498,7 +466,7 @@
         <h2>밥은 맛있는지,<br>주차는 편한지</h2>
         <p class="desc">다녀온 사람들의 후기를 가기 전에 미리 확인하세요.</p>
       </div>
-      <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/screens/venue-reviews-dark.webp"><img src="/assets/screens/venue-reviews-light.webp" alt="식사, 주차, 분위기 평가가 요약된 화:답 앱 식장 후기 화면" width="720" height="1350" loading="lazy"></picture></div>
+      <div class="phone"><img src="/assets/screens/venue-reviews-light.webp" alt="식사, 주차, 분위기 평가가 요약된 화:답 앱 식장 후기 화면" width="720" height="1350" loading="lazy"></div>
     </div>
   </div>
 
