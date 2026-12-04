@@ -133,10 +133,8 @@
   .hero {
     padding: 88px 0 72px;
     text-align: center;
-  }
-  .blue-band {
-    background: linear-gradient(160deg, #2a9cf6 0%, #3dd3f3 100%);
-    color: #ffffff;
+    background:
+      radial-gradient(60% 50% at 50% 0%, var(--surface-2), transparent 70%);
   }
   .hero-icon-wrap {
     position: relative;
@@ -147,7 +145,7 @@
     content: "";
     position: absolute;
     inset: -34px;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.55) 0%, transparent 68%);
+    background: radial-gradient(circle, var(--accent-tint) 0%, transparent 68%);
     opacity: 0.5;
     filter: blur(4px);
     animation: pulse-glow 4.5s ease-in-out infinite;
@@ -157,24 +155,25 @@
     width: 84px;
     height: 84px;
     border-radius: 22px;
-    box-shadow: 0 14px 30px -10px rgba(10, 60, 130, 0.5), 0 0 0 3px rgba(255, 255, 255, 0.35);
+    box-shadow: 0 12px 28px -12px rgba(31, 142, 241, 0.3);
     display: block;
     opacity: 0;
     animation: rise-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.05s forwards;
   }
   .hero h1 {
+    font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
     font-weight: 800;
     font-size: clamp(2.6rem, 6vw, 3.6rem);
-    letter-spacing: -0.01em;
+    letter-spacing: 0.02em;
     margin: 0 0 16px;
     text-wrap: balance;
-    color: #ffffff;
+    color: var(--ink);
     opacity: 0;
     animation: rise-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.18s forwards;
   }
   .hero p.tagline {
     font-size: 1.05rem;
-    color: rgba(255, 255, 255, 0.92);
+    color: var(--ink-soft);
     margin: 0 auto;
     max-width: 34ch;
     line-height: 1.6;
@@ -183,10 +182,10 @@
     animation: rise-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
   }
   .hero .eng {
+    font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
     font-size: 0.82rem;
-    font-weight: 600;
     letter-spacing: 0.32em;
-    color: rgba(255, 255, 255, 0.8);
+    color: var(--gold);
     text-transform: uppercase;
     margin: 22px 0 0;
     opacity: 0;
@@ -229,7 +228,7 @@
     border: 1px solid var(--border);
     border-radius: 28px;
     background: var(--surface);
-    box-shadow: 0 28px 56px -20px rgba(10, 60, 130, 0.45);
+    box-shadow: 0 24px 48px -24px rgba(31, 142, 241, 0.3);
     overflow: hidden;
     line-height: 0;
   }
@@ -243,6 +242,9 @@
   .section {
     padding: 80px 0;
   }
+  .section-tint {
+    background: var(--surface-2);
+  }
   .section .wrap {
     max-width: 960px;
     display: flex;
@@ -254,7 +256,7 @@
   .eyebrow {
     font-size: 0.9rem;
     font-weight: 700;
-    color: rgba(255, 255, 255, 0.85);
+    color: var(--accent-strong);
     margin: 0 0 12px;
   }
   .section h2,
@@ -270,13 +272,10 @@
     text-wrap: balance;
     color: var(--ink);
   }
-  .section h2 {
-    color: #ffffff;
-  }
   .section .desc {
     font-size: 1.02rem;
     line-height: 1.7;
-    color: rgba(255, 255, 255, 0.9);
+    color: var(--ink-soft);
     max-width: 32ch;
     margin: 0 auto;
     word-break: keep-all;
@@ -354,7 +353,7 @@
   .cta {
     padding: 88px 0;
     text-align: center;
-    border-top: 1px solid var(--border);
+    background: var(--surface-2);
   }
 
   /* ---------- 스토어 배지 ---------- */
@@ -427,7 +426,6 @@
 </head>
 <body>
 
-<div class="blue-band">
 <div class="hero">
   <div class="wrap">
     <span class="hero-icon-wrap"><img class="hero-icon" alt="" src="/assets/hero-icon.webp" width="84" height="84"></span>
@@ -438,7 +436,7 @@
   </div>
 </div>
 
-  <div class="section reveal">
+  <div class="section section-tint reveal">
     <div class="wrap">
       <div class="copy">
         <p class="eyebrow">청첩장 정리</p>
@@ -460,7 +458,7 @@
     </div>
   </div>
 
-  <div class="section reveal">
+  <div class="section section-tint reveal">
     <div class="wrap">
       <div class="copy">
         <p class="eyebrow">식장 후기</p>
@@ -470,7 +468,6 @@
       <div class="phone"><img src="/assets/screens/venue-reviews-light.webp" alt="인기 예식장과 식사·주차·분위기 점수가 보이는 화:답 앱 식장 후기 화면" width="720" height="1350" loading="lazy"></div>
     </div>
   </div>
-</div>
 
 <div class="faq reveal">
   <div class="wrap">
