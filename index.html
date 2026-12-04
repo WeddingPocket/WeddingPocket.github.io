@@ -6,7 +6,7 @@
 <title>화:답 - 청첩장 정리·축의금 기록 앱</title>
 <meta name="description" content="청첩장 링크 하나로 예식 정보 정리, 축의금 기록과 식장 후기까지.">
 <link rel="canonical" href="https://www.hwadap.co.kr/">
-<meta name="theme-color" content="#fffaf5">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="화:답">
 <meta property="og:title" content="화:답 - 청첩장 정리·축의금 기록 앱">
@@ -90,7 +90,7 @@
           "name": "식장 후기는 누가 쓰나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "앱을 쓰는 회원이 직접 써요. 이미 지난 예식 중 불참이 아니고 축의금을 기록한 예식에만 쓸 수 있고, 이름은 \"김**\"처럼 가려서 보여요."
+            "text": "앱을 쓰는 회원이 직접 써요. 다녀온 예식의 축의금을 기록하면 쓸 수 있고, 이름은 \"김**\"처럼 가려서 보여요."
           }
         }
       ]
@@ -98,56 +98,23 @@
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <style>
-  /* ---- 토큰: 라이트(기본) ---- */
+  /* ---- 토큰 ---- */
   :root {
-    --bg: #fffaf5;
+    --bg: #ffffff;
     --surface: #ffffff;
-    --surface-2: #fdf2f4;
-    --ink: #1f1a24;
-    --ink-soft: rgba(31, 26, 36, 0.62);
-    --ink-faint: rgba(31, 26, 36, 0.4);
-    --accent: #d1546f;
-    --accent-strong: #b13c58;
-    --accent-tint: #eea0af;
-    --gold: #c99a4c;
-    --border: rgba(31, 26, 36, 0.09);
-    --border-soft: rgba(31, 26, 36, 0.06);
-  }
-  /* ---- 토큰: 시스템 다크(명시적 선택 없을 때) ---- */
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: #171219;
-      --surface: rgba(255, 255, 255, 0.045);
-      --surface-2: rgba(209, 84, 111, 0.1);
-      --ink: #fffaf5;
-      --ink-soft: rgba(255, 250, 245, 0.68);
-      --ink-faint: rgba(255, 250, 245, 0.42);
-      --accent: #e2758c;
-      --accent-strong: #eea0af;
-      --accent-tint: #8f2f47;
-      --gold: #e0b872;
-      --border: rgba(255, 255, 255, 0.11);
-      --border-soft: rgba(255, 255, 255, 0.07);
-    }
-  }
-  /* ---- 토큰: 명시적 다크 선택 ---- */
-  :root[data-theme="dark"] {
-    --bg: #171219;
-    --surface: rgba(255, 255, 255, 0.045);
-    --surface-2: rgba(209, 84, 111, 0.1);
-    --ink: #fffaf5;
-    --ink-soft: rgba(255, 250, 245, 0.68);
-    --ink-faint: rgba(255, 250, 245, 0.42);
-    --accent: #e2758c;
-    --accent-strong: #eea0af;
-    --accent-tint: #8f2f47;
-    --gold: #e0b872;
-    --border: rgba(255, 255, 255, 0.11);
-    --border-soft: rgba(255, 255, 255, 0.07);
+    --surface-2: #eaf4fe;
+    --ink: #1b2233;
+    --ink-soft: rgba(27, 34, 51, 0.64);
+    --ink-faint: rgba(27, 34, 51, 0.45);
+    --accent: #1f8ef1;
+    --accent-strong: #1672c7;
+    --accent-tint: #9fd0fa;
+    --gold: #1f8ef1;
+    --border: rgba(27, 34, 51, 0.1);
+    --border-soft: rgba(27, 34, 51, 0.06);
   }
 
   * { box-sizing: border-box; }
@@ -155,7 +122,7 @@
     margin: 0;
     background: var(--bg);
     color: var(--ink);
-    font-family: "Noto Sans KR", -apple-system, "Malgun Gothic", sans-serif;
+    font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
     -webkit-font-smoothing: antialiased;
   }
   img { max-width: 100%; }
@@ -188,13 +155,13 @@
     width: 84px;
     height: 84px;
     border-radius: 22px;
-    box-shadow: 0 12px 28px -12px rgba(177, 60, 88, 0.35);
+    box-shadow: 0 12px 28px -12px rgba(31, 142, 241, 0.3);
     display: block;
     opacity: 0;
     animation: rise-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.05s forwards;
   }
   .hero h1 {
-    font-family: "Nanum Myeongjo", serif;
+    font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
     font-weight: 800;
     font-size: clamp(2.6rem, 6vw, 3.6rem);
     letter-spacing: 0.02em;
@@ -215,7 +182,7 @@
     animation: rise-in 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
   }
   .hero .eng {
-    font-family: "Nanum Myeongjo", serif;
+    font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
     font-size: 0.82rem;
     letter-spacing: 0.32em;
     color: var(--gold);
@@ -261,7 +228,7 @@
     border: 1px solid var(--border);
     border-radius: 28px;
     background: var(--surface);
-    box-shadow: 0 24px 48px -24px rgba(177, 60, 88, 0.35);
+    box-shadow: 0 24px 48px -24px rgba(31, 142, 241, 0.3);
     overflow: hidden;
     line-height: 0;
   }
@@ -295,7 +262,7 @@
   .section h2,
   .faq h2,
   .cta h2 {
-    font-family: "Noto Sans KR", -apple-system, "Malgun Gothic", sans-serif;
+    font-family: "Pretendard Variable", Pretendard, -apple-system, "Malgun Gothic", sans-serif;
     font-weight: 800;
     font-size: clamp(1.9rem, 5vw, 2.4rem);
     line-height: 1.3;
@@ -461,7 +428,7 @@
 
 <div class="hero">
   <div class="wrap">
-    <span class="hero-icon-wrap"><img class="hero-icon" alt="" src="data:image/webp;base64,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"></span>
+    <span class="hero-icon-wrap"><img class="hero-icon" alt="" src="/assets/hero-icon.webp" width="84" height="84"></span>
     <h1>화:답</h1>
     <p class="tagline">청첩장 정리부터 축의금 기록, 식장 후기까지<br>한 곳에서</p>
     <p class="eng">HWA : DAP</p>
@@ -476,7 +443,7 @@
         <h2>청첩장 받으면<br>링크만 붙여넣으세요</h2>
         <p class="desc">예식 날짜, 장소, 계좌까지 알아서 정리해 드려요.</p>
       </div>
-      <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/screens/invite-detail-dark.webp"><img src="/assets/screens/invite-detail-light.webp" alt="청첩장에서 정리된 예식 일시·장소·계좌가 보이는 화:답 앱의 예식 상세 화면" width="720" height="1350" loading="lazy"></picture></div>
+      <div class="phone"><img src="/assets/screens/invite-detail-light.webp" alt="청첩장에서 정리된 예식 일시·장소·계좌와 친구 평균 축의금이 보이는 화:답 앱의 예식 상세 화면" width="720" height="1350" loading="lazy"></div>
     </div>
   </div>
 
@@ -485,9 +452,9 @@
       <div class="copy">
         <p class="eyebrow">축의금 기록</p>
         <h2>누구한테 얼마 냈는지<br>이제 안 헷갈려요</h2>
-        <p class="desc">낸 축의금이 한곳에 모이고, 관계별로 다른 사람들은 얼마 냈는지도 보여요.</p>
+        <p class="desc">엑셀·구글 시트로 쓰던 장부도 가져오고, 다른 사람들이 낸 평균 <span style="white-space:nowrap">현금·계좌이체</span> 금액도 볼 수 있어요.</p>
       </div>
-      <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/screens/ledger-dark.webp"><img src="/assets/screens/ledger-light.webp" alt="낸 축의금 총액과 예식별 기록이 보이는 화:답 앱 장부 화면" width="720" height="1350" loading="lazy"></picture></div>
+      <div class="phone"><img src="/assets/screens/ledger-light.webp" alt="낸 축의금 총액과 예식별 기록이 보이는 화:답 앱 축의금 장부 화면" width="720" height="1350" loading="lazy"></div>
     </div>
   </div>
 
@@ -496,9 +463,9 @@
       <div class="copy">
         <p class="eyebrow">식장 후기</p>
         <h2>밥은 맛있는지,<br>주차는 편한지</h2>
-        <p class="desc">다녀온 사람들의 후기를 가기 전에 미리 확인하세요.</p>
+        <p class="desc">식사·주차·분위기 점수와 지역별 인기 예식장을 가기 전에 확인하세요.</p>
       </div>
-      <div class="phone"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/screens/venue-reviews-dark.webp"><img src="/assets/screens/venue-reviews-light.webp" alt="식사, 주차, 분위기 평가가 요약된 화:답 앱 식장 후기 화면" width="720" height="1350" loading="lazy"></picture></div>
+      <div class="phone"><img src="/assets/screens/venue-reviews-light.webp" alt="인기 예식장과 식사·주차·분위기 점수가 보이는 화:답 앱 식장 후기 화면" width="720" height="1350" loading="lazy"></div>
     </div>
   </div>
 
@@ -519,7 +486,7 @@
       </details>
       <details>
         <summary>식장 후기는 누가 쓰나요?</summary>
-        <p>앱을 쓰는 회원이 직접 써요. 이미 지난 예식 중 불참이 아니고 축의금을 기록한 예식에만 쓸 수 있고, 이름은 "김**"처럼 가려서 보여요.</p>
+        <p>앱을 쓰는 회원이 직접 써요. 다녀온 예식의 축의금을 기록하면 쓸 수 있고, 이름은 "김**"처럼 가려서 보여요.</p>
       </details>
   </div>
 </div>
